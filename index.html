@@ -4,43 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zhonglong Peng</title>
-  <meta name="description" content="Zhonglong Peng, master's student at UCAS and the Institute of Physics, CAS. Research in crystal structure generation and powder X-ray diffraction.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Zhonglong Peng, master's student at UCAS. Research in multimodal scientific modeling, crystal structure generation, and diffraction.">
+  <meta name="theme-color" content="#f5f4ee">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310243c'/%3E%3Cpath d='M8 9h16L9 23h15' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main" data-en="Skip to content" data-zh="跳转到正文">Skip to content</a>
-  <main id="main">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-bar">
+      <nav aria-label="Page sections">
+        <a href="#research">Research</a>
+        <a href="#software">Software</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#competitions">Competitions</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
     <header class="introduction">
-      <div class="name-row">
-        <h1><span data-en="Zhonglong Peng" data-zh="彭忠龙">Zhonglong Peng</span><span class="alternate-name" data-en="彭忠龙" data-zh="Zhonglong Peng">彭忠龙</span></h1>
-        <button id="language-toggle" class="language-button" type="button" aria-label="切换到中文">中文</button>
-      </div>
-      <p data-en="I am a master's student in Artificial Intelligence at the University of Chinese Academy of Sciences, conducting research at the Institute of Physics, Chinese Academy of Sciences." data-zh="我是中国科学院大学人工智能专业的硕士研究生，在中国科学院物理研究所开展研究。">I am a master's student in Artificial Intelligence at the University of Chinese Academy of Sciences, conducting research at the Institute of Physics, Chinese Academy of Sciences.</p>
-      <p data-en="My research focuses on AI for Science (AI4S), particularly crystal structure generation (CSP) and powder X-ray diffraction (PXRD) analysis. I work on geometric generative models for metal–organic framework (MOF) assembly and multiphase identification from diffraction patterns. I also develop tools for extracting and checking crystallographic data from scientific literature." data-zh="我的研究方向是 AI for Science（AI4S），主要围绕晶体结构生成(CSP)与粉末 X 射线衍射（PXRD）分析，包括金属有机框架（MOF）的几何生成模型，以及从衍射谱中识别多物相。同时，我也参与科学文献中晶体学数据的抽取、检查与相关工具开发。">My research focuses on AI for Science (AI4S), particularly crystal structure generation (CSP) and powder X-ray diffraction (PXRD) analysis. I work on geometric generative models for metal–organic framework (MOF) assembly and multiphase identification from diffraction patterns. I also develop tools for extracting and checking crystallographic data from scientific literature.</p>
-      <p class="quick-links"><a href="mailto:pengzhonglong24@mails.ucas.ac.cn">pengzhonglong24@mails.ucas.ac.cn</a><span aria-hidden="true"> / </span><a href="#research" data-en="Research" data-zh="研究">Research</a><span aria-hidden="true"> / </span><a href="#experience" data-en="Experience" data-zh="经历">Experience</a></p>
+      <h1>Zhonglong Peng</h1>
+      <p class="intro-lead">I’m a master’s student working on AI for science. I focus on crystal structure generation and diffraction analysis. I’m also interested in modeling spectra, structures, and scientific text together and in using reinforcement learning (RL) for scientific reasoning.</p>
     </header>
 
     <section id="research" aria-labelledby="research-heading">
-      <h2 id="research-heading" data-en="Research" data-zh="研究工作">Research</h2>
+      <h2 id="research-heading">Selected research</h2>
       <article class="paper">
         <a class="paper-figure" href="https://arxiv.org/abs/2610.05843" aria-label="Read the AnchorPose paper"><img src="assets/anchorpose.png" width="2477" height="852" alt="AnchorPose method: anchor representation, coordinate generation, rigid reconstruction, and periodic MOF assembly"></a>
         <div class="paper-text">
           <h3><a href="https://arxiv.org/abs/2610.05843">AnchorPose for Geometry-Aware MOF Assembly through Meso-Grained Pose Generation</a></h3>
           <p class="authors"><strong>Zhonglong Peng</strong>, Rui Jiao, Chang Chen, Geng Zhong, Qiuliang Liu, Shifeng Jin</p>
           <p class="paper-status">arXiv:2610.05843, 2026.10</p>
-          <p data-en="We introduce AnchorPose, a geometry-aware framework for assembling periodic MOFs from given building blocks. It represents each block's pose through a small set of atoms with fixed identities, linking pose generation to the block's size and shape. Bayesian Flow Networks generate anchor coordinates, and rigid alignment recovers each block's position and orientation. The framework returns reconstructed anchors to subsequent generation steps, preserving internal block structure while generating the spatial arrangement between blocks." data-zh="我们提出 AnchorPose，将构建块的几何形状纳入周期 MOF 的姿态生成。它用少量原子身份固定的锚点表示构建块，把构建块的大小、形状与空间姿态联系起来。贝叶斯流网络生成锚点坐标，刚体对齐恢复完整构建块的位置与取向，并将重建后的锚点反馈到后续生成。这个生成与重建交替的框架保留了构建块内部结构，生成构建块之间的空间布局。">We introduce AnchorPose, a geometry-aware framework for assembling periodic MOFs from given building blocks. It represents each block's pose through a small set of atoms with fixed identities, linking pose generation to the block's size and shape. Bayesian Flow Networks generate anchor coordinates, and rigid alignment recovers each block's position and orientation. The framework returns reconstructed anchors to subsequent generation steps, preserving internal block structure while generating the spatial arrangement between blocks.</p>
+          <p>We introduce AnchorPose, a geometry-aware framework for assembling periodic MOFs from given building blocks. It represents each block's pose through a small set of atoms with fixed identities, linking pose generation to the block's size and shape. Bayesian Flow Networks generate anchor coordinates, and rigid alignment recovers each block's position and orientation. The framework returns reconstructed anchors to subsequent generation steps, preserving internal block structure while generating the spatial arrangement between blocks.</p>
         </div>
       </article>
-      <article class="paper">
+      <article class="paper" id="phase-matcher">
         <a class="paper-figure" href="https://arxiv.org/abs/2610.05844" aria-label="Read the PhaseMatcher paper"><img src="assets/phasematcher.png" width="1752" height="897" alt="PhaseMatcher progressively identifies phases and updates their spectral contributions" loading="lazy"></a>
         <div class="paper-text">
           <h3><a href="https://arxiv.org/abs/2610.05844">PhaseMatcher: Autoregressive Phase-Set Identification with Spectral Decomposition</a></h3>
           <p class="authors"><strong>Zhonglong Peng</strong>, Qiuliang Liu, Chang Chen, Geng Zhong, Qi Li, Lihong Wang, Lan Jiang, Shifeng Jin</p>
           <p class="paper-status">arXiv:2610.05844, 2026.10</p>
-          <p data-en="We introduce PhaseMatcher, an autoregressive framework that combines phase prediction, spectral decomposition, and stopping decisions for multiphase PXRD analysis. After each phase prediction, the decomposition module jointly re-estimates all selected phase contributions and the residual using the original pattern and their reference patterns. The updated residual guides the next prediction, while a separate stopping module determines when to end identification." data-zh="我们提出 PhaseMatcher，将多物相 PXRD 分析组织为物相预测、谱图分解与停止判断相结合的自回归框架。每次预测一个物相后，谱图分解模块都结合原始谱图和全部已选物相的参考谱，联合重估各物相的谱图贡献与残差。更新后的残差引导下一步物相预测，独立的停止模块决定何时结束识别。">We introduce PhaseMatcher, an autoregressive framework that combines phase prediction, spectral decomposition, and stopping decisions for multiphase PXRD analysis. After each phase prediction, the decomposition module jointly re-estimates all selected phase contributions and the residual using the original pattern and their reference patterns. The updated residual guides the next prediction, while a separate stopping module determines when to end identification.</p>
+          <p>We introduce PhaseMatcher, an autoregressive framework that combines phase prediction, spectral decomposition, and stopping decisions for multiphase PXRD analysis. After each phase prediction, the decomposition module jointly re-estimates all selected phase contributions and the residual using the original pattern and their reference patterns. The updated residual guides the next prediction, while a separate stopping module determines when to end identification.</p>
         </div>
       </article>
 
@@ -50,7 +55,7 @@
           <h3><a href="https://arxiv.org/abs/2610.01315">EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations</a></h3>
           <p class="authors">Qiuliang Liu, Liming Wu, Qi Li, <strong>Zhonglong Peng</strong>, Chang Chen, Xiaolong Chen, Wenbing Huang, Shifeng Jin</p>
           <p class="paper-status">NeurIPS 2026</p>
-          <p data-en="Formula-conditioned generation of disordered crystal structures. EP-Flow jointly generates occupancies, atomic coordinates, and lattice parameters through flow matching with composition and site-occupancy constraints." data-zh="根据化学组成生成无序晶体结构。EP-Flow 通过带组成与位点占位约束的流匹配，联合生成占位分布、原子坐标和晶格参数。">Formula-conditioned generation of disordered crystal structures. EP-Flow jointly generates occupancies, atomic coordinates, and lattice parameters through flow matching with composition and site-occupancy constraints.</p>
+          <p>Formula-conditioned generation of disordered crystal structures. EP-Flow jointly generates occupancies, atomic coordinates, and lattice parameters through flow matching with composition and site-occupancy constraints.</p>
         </div>
       </article>
       <article class="paper">
@@ -59,48 +64,86 @@
           <h3><a href="https://arxiv.org/abs/2609.28987">Generative crystallographic phasing through invariant relationships</a></h3>
           <p class="authors">Qi Li, Rui Jiao, Liming Wu, Chang Chen, Tiannian Zhu, Bintang Wang, Qiuliang Liu, <strong>Zhonglong Peng</strong>, Munan Hao, YingPeng Yu, Lin Yao, Wei Ding, Mao Su, Lei Bai, Yang Liu, Hongming Weng, Wenbing Huang, Shifeng Jin, Xiaolong Chen</p>
           <p class="paper-status">arXiv:2609.28987, 2026.09</p>
-          <p data-en="PhiGen learns origin-independent phase relationships to recover diffraction phases. It combines symmetry constraints with generative models for binary phases in centrosymmetric crystals and continuous phases in non-centrosymmetric crystals." data-zh="PhiGen 学习不依赖原点选择的相位关系，结合晶体对称性约束与生成模型，恢复中心对称晶体的二值相位和非中心对称晶体的连续相位。">PhiGen learns origin-independent phase relationships to recover diffraction phases. It combines symmetry constraints with generative models for binary phases in centrosymmetric crystals and continuous phases in non-centrosymmetric crystals.</p>
+          <p>PhiGen learns origin-independent phase relationships to recover diffraction phases. It combines symmetry constraints with generative models for binary phases in centrosymmetric crystals and continuous phases in non-centrosymmetric crystals.</p>
         </div>
       </article>
     </section>
 
     <section id="software" aria-labelledby="software-heading">
-      <h2 id="software-heading" data-en="Scientific data and software" data-zh="科学数据与软件">Scientific data and software</h2>
+      <h2 id="software-heading">Scientific data and software</h2>
       <div class="software-entry">
-        <h3><a href="https://cmpdc.iphy.ac.cn/diff/#/materials" data-en="CSDD: Crystal Structure and Diffraction Database" data-zh="CSDD 晶体结构与衍射数据库">CSDD: Crystal Structure and Diffraction Database</a></h3>
-        <p data-en="I contribute to CSDD, the Crystal Structure and Diffraction Database, which connects crystal structures and powder and single-crystal diffraction data with their source publications. It covers X-ray and neutron diffraction, with element-based search, interactive 3D structures, multiwavelength diffraction calculation, and data downloads. Researchers can upload powder patterns for peak detection and phase identification, or match structures using single-crystal cell parameters, then check the candidates against the linked structures, reference diffraction data, and publications." data-zh="我参与建设 CSDD 晶体结构与衍射数据库，它将晶体结构、粉末与单晶衍射数据和原始文献关联起来，涵盖 X 射线与中子衍射。网页支持按元素检索、三维结构展示、多波长衍射计算和数据下载。研究者还可以上传粉末谱图进行寻峰与物相检索，或根据单晶晶胞参数匹配结构，再结合候选条目中的结构、参考衍射数据和文献核验结果。">I contribute to CSDD, the Crystal Structure and Diffraction Database, which connects crystal structures and powder and single-crystal diffraction data with their source publications. It covers X-ray and neutron diffraction, with element-based search, interactive 3D structures, multiwavelength diffraction calculation, and data downloads. Researchers can upload powder patterns for peak detection and phase identification, or match structures using single-crystal cell parameters, then check the candidates against the linked structures, reference diffraction data, and publications.</p>
+        <h3><a href="https://cmpdc.iphy.ac.cn/diff/#/materials">CSDD: Crystal Structure and Diffraction Database</a></h3>
+        <p>I contribute to CSDD, the Crystal Structure and Diffraction Database, which connects crystal structures and powder and single-crystal diffraction data with their source publications. It covers X-ray and neutron diffraction, with element-based search, interactive 3D structures, multiwavelength diffraction calculation, and data downloads. Researchers can upload powder patterns for peak detection and phase identification, or match structures using single-crystal cell parameters, then check the candidates against the linked structures, reference diffraction data, and publications.</p>
       </div>
       <div class="software-entry">
         <h3>CIF Editor</h3>
-        <p data-en="I contribute to CIF Editor, an agent for extracting crystallographic information from scientific literature and checking and editing CIF records. It assists with symmetry-constrained cell completion, checks on atomic coordinates and occupancies, and comparison against the source literature. Records are prepared for database ingestion after human review." data-zh="我参与开发 CIF Editor，一个面向科学文献的晶体学信息提取与 CIF 检查、编辑的 Agent。它辅助完成对称性约束下的晶胞参数补全、原子坐标与占位检查，并对照原始文献核验，经人工审核后整理入库。">I contribute to CIF Editor, an agent for extracting crystallographic information from scientific literature and checking and editing CIF records. It assists with symmetry-constrained cell completion, checks on atomic coordinates and occupancies, and comparison against the source literature. Records are prepared for database ingestion after human review.</p>
+        <p>I contribute to CIF Editor, an agent for extracting crystallographic information from scientific literature and checking and editing CIF records. It assists with symmetry-constrained cell completion, checks on atomic coordinates and occupancies, and comparison against the source literature. Records are prepared for database ingestion after human review.</p>
       </div>
       <div class="software-entry">
         <h3><a href="https://matelab.iphy.ac.cn/">MatElab</a></h3>
-        <p data-en="I contribute to building MatElab, an electronic laboratory where researchers record experiments, manage research data, and use plugins to run analyses. I have also developed diffraction plugins on MatElab for file conversion, automatic peak detection, phase identification, and unit-cell matching. The accompanying record templates retain raw files and search settings, while the plugins write candidate tables, diffraction comparisons, and database links back to the same record for review. Experimental data can also be submitted for review and transferred to the database once approved." data-zh="我参与建设 MatElab 电子实验室，研究者可以在其中记录实验过程、管理科研数据，并通过插件调用分析工具。我基于该平台开发了晶体衍射插件，设计了格式转换、自动寻峰、物相检索和晶胞匹配功能。配套记录模板保存原始文件和检索条件，插件返回的候选条目、谱图对比及数据库详情链接也会写回同一份记录，便于后续复核。需要汇交的数据通过提交流程，经人工审核后进入数据库。">I contribute to building MatElab, an electronic laboratory where researchers record experiments, manage research data, and use plugins to run analyses. I have also developed diffraction plugins on MatElab for file conversion, automatic peak detection, phase identification, and unit-cell matching. The accompanying record templates retain raw files and search settings, while the plugins write candidate tables, diffraction comparisons, and database links back to the same record for review. Experimental data can also be submitted for review and transferred to the database once approved.</p>
+        <p>I contribute to building MatElab, an electronic laboratory where researchers record experiments, manage research data, and use plugins to run analyses. I have also developed diffraction plugins on MatElab for file conversion, automatic peak detection, phase identification, and unit-cell matching. The accompanying record templates retain raw files and search settings, while the plugins write candidate tables, diffraction comparisons, and database links back to the same record for review. Experimental data can also be submitted for review and transferred to the database once approved.</p>
       </div>
     </section>
 
     <section id="experience" aria-labelledby="experience-heading">
-      <h2 id="experience-heading" data-en="Experience" data-zh="工作经历">Experience</h2>
-      <div class="experience-entry">
-        <div class="entry-heading"><h3>ScienceOne — <a href="https://scienceone-ai.github.io/S1-Omni/" data-en="S1-Omni" data-zh="磐石大模型">S1-Omni</a></h3><span class="date" data-en="Nov 2026–present" data-zh="2026 年 11 月至今">Nov 2026–present</span></div>
-        <p data-en="I work on a unified spectrum model." data-zh="负责谱统一模型研发。">I work on a unified spectrum model.</p>
-      </div>
-      <div class="experience-entry">
-        <div class="entry-heading"><h3 data-en="DP Technology - Life Sciences - Baymax" data-zh="深势科技 - 生命科学 - Baymax">DP Technology - Life Sciences - Baymax</h3><span class="date" data-en="May–Nov 2026" data-zh="2026 年 5–11 月">May–Nov 2026</span></div>
-        <p><span data-en="As a Biomedical AI Agent Engineering Intern, I contributed to " data-zh="曾担任生物医药 AI Agent 工程师实习生，参与药物研发智能体 ">As a Biomedical AI Agent Engineering Intern, I contributed to </span><a href="https://pharmmaster.bohrium.com/">PharmMaster</a><span data-en=", a drug research agent that supports target research, patent search and analysis, and molecular search and design. My work focused on experimental development of Markush R-group structuring within its chemical patent extraction workflow." data-zh=" 的开发。它支持靶点调研、专利检索与解析，以及分子检索与设计。在其中的化学专利提取环节，我主要负责 Markush R 基团结构化的实验开发。">, a drug research agent that supports target research, patent search and analysis, and molecular search and design. My work focused on experimental development of Markush R-group structuring within its chemical patent extraction workflow.</span></p>
-      </div>
-      <div class="experience-entry">
-        <div class="entry-heading"><h3 data-en="Super Genius, Beijing" data-zh="超天才技术开发（北京）">Super Genius, Beijing</h3><span class="date" data-en="Feb–Apr 2026" data-zh="2026 年 2–4 月">Feb–Apr 2026</span></div>
-        <p data-en="Agent Developer Intern. Voice-agent prototypes, conversation memory, and tool-call tracing." data-zh="Agent 开发工程师（实习）。参与语音智能体原型、会话记忆与工具调用追踪开发。">Agent Developer Intern. Voice-agent prototypes, conversation memory, and tool-call tracing.</p>
-      </div>
+      <h2 id="experience-heading">Experience</h2>
+      <article class="experience-entry">
+        <div class="entry-heading">
+          <h3>ByteDance</h3>
+          <span class="date">Nov 2026–present</span>
+        </div>
+        <p>Multimodal Model Research Intern. I work on post-training and evaluating vision-language models, including reinforcement learning for visual reasoning.</p>
+      </article>
+      <article class="experience-entry">
+        <div class="entry-heading">
+          <h3>CATL</h3>
+          <span class="date">Aug–Oct 2026</span>
+        </div>
+        <p>AI for Science Research Intern. I worked on combining diffraction patterns with composition data to identify battery materials and predict their properties.</p>
+      </article>
+      <article class="experience-entry">
+        <div class="entry-heading">
+          <h3>DP Technology</h3>
+          <span class="date">May–Jul 2026</span>
+        </div>
+        <p>Biomedical AI Agent Engineering Intern. I worked on extracting Markush R-group information from chemical patents for <a href="https://pharmmaster.bohrium.com/">PharmMaster</a>.</p>
+      </article>
+      <article class="experience-entry">
+        <div class="entry-heading">
+          <h3>UniPat AI</h3>
+          <span class="date">Feb–Apr 2026</span>
+        </div>
+        <p>LLM Algorithm Intern. I built tasks to evaluate agents that use tools and explored reinforcement learning for multi-step reasoning.</p>
+      </article>
     </section>
 
     <section id="education" aria-labelledby="education-heading">
-      <h2 id="education-heading" data-en="Education" data-zh="教育经历">Education</h2>
-      <div class="education-entry"><div class="entry-heading"><h3 data-en="University of Chinese Academy of Sciences" data-zh="中国科学院大学">University of Chinese Academy of Sciences</h3><span class="date" data-en="2024–present" data-zh="2024 年至今">2024–present</span></div><p data-en="Master’s program in Artificial Intelligence. Research training at the Institute of Physics, CAS." data-zh="人工智能硕士，在中国科学院物理研究所培养。">Master’s program in Artificial Intelligence. Research training at the Institute of Physics, CAS.</p></div>
-      <div class="education-entry"><div class="entry-heading"><h3 data-en="Central South University of Forestry and Technology" data-zh="中南林业科技大学">Central South University of Forestry and Technology</h3><span class="date">2020–2024</span></div><p data-en="Bachelor’s degree in Wood Science and Engineering." data-zh="木材科学与工程学士。">Bachelor’s degree in Wood Science and Engineering.</p></div>
+      <h2 id="education-heading">Education</h2>
+      <div class="education-entry"><div class="entry-heading"><h3>University of Chinese Academy of Sciences</h3><span class="date">2024–present</span></div><p>Master’s program in Artificial Intelligence.</p></div>
+      <div class="education-entry"><div class="entry-heading"><h3>Central South University of Forestry and Technology</h3><span class="date">2020–2024</span></div><p>Bachelor’s degree in Wood Science and Engineering.</p></div>
+    </section>
+
+    <section id="competitions" aria-labelledby="competitions-heading">
+      <h2 id="competitions-heading">Competitions</h2>
+      <ul class="competition-list">
+        <li>
+          <h3><a href="https://www.kaggle.com/competitions/neurips-open-polymer-prediction-2025/overview">NeurIPS Open Polymer Prediction 2025</a></h3>
+          <p>Kaggle · Predict polymer properties from molecular structure.</p>
+        </li>
+        <li>
+          <h3><a href="https://www.kaggle.com/competitions/lux-ai-season-3/overview/getting-started">NeurIPS 2024 Lux AI Season 3</a></h3>
+          <p>Kaggle · Compare learned policies and rule-based strategies in multi-agent games.</p>
+        </li>
+        <li>
+          <h3><a href="https://aistudio.baidu.com/aistudio/competition/detail/695">Energy AI Challenge</a></h3>
+          <p>Baidu PaddlePaddle AI Studio · Detect anomalies in battery operating data.</p>
+        </li>
+      </ul>
     </section>
   </main>
+  <footer class="site-footer" id="contact">
+    <p>Feel free to email me if you’d like to chat about AI for science.</p>
+    <p>pengzhonglong24@mails.ucas.ac.cn</p>
+  </footer>
 </body>
 </html>
