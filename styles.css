@@ -135,6 +135,16 @@ main > section > h2 { margin-bottom: 20px; }
 }
 .site-footer p + p { margin-top: 6px; }
 
+.site-traffic {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 14px;
+  color: var(--secondary);
+  font-size: .875rem;
+}
+
 @media (max-width: 850px) {
   #software { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

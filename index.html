@@ -144,13 +144,19 @@
   <footer class="site-footer" id="contact">
     <p>Feel free to email me if you’d like to chat about AI for science.</p>
     <p>pengzhonglong24@mails.ucas.ac.cn</p>
+    <template id="visitor-counter">
+      <div class="site-traffic">
+        <p>Counter.gratis uses IP addresses to count daily visits.</p>
+        <a href="https://counter.gratis/?language=en&amp;ID=703528d2" target="_top">
+          <img src="https://besucherzaehler.gratis/counter.php?ID=703528d2&amp;STYLE=0" alt="View visitor statistics" referrerpolicy="no-referrer">
+        </a>
+      </div>
+    </template>
   </footer>
   <script>
     if (location.hostname === 'ucaspzl.github.io') {
-      // Record one anonymous page view on the public site.
-      const pageView = new Image();
-      pageView.referrerPolicy = 'no-referrer';
-      pageView.src = 'https://hits.sh/ucaspzl.github.io.svg';
+      const counter = document.getElementById('visitor-counter');
+      counter.replaceWith(counter.content.cloneNode(true));
     }
   </script>
 </body>
